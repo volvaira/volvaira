@@ -1,0 +1,15 @@
+{
+  "_note": "Now spinning: what Volvaira ships. Only status \"live\" items are announced (once each, as \"Now spinning: …\") and used as proof. The first run seeds every live item WITHOUT posting. Seeded 28-11-2026 from web /shipped and checked against the local API (dashboard.json): live = a real result came back; pending = cannot be confirmed yet. volvaira.xyz itself is not public yet (DNS + deploy pending); the links work once it is.",
+  "items": [
+    { "id": "feeds", "status": "live", "title": "Chainlink feed reader for stock tokens", "text": "29 Chainlink feeds on Robinhood Chain (24/5 and 24/7), price and roundId per feed, paused outside the market window.", "check": "https://volvaira.xyz/api/feeds" },
+    { "id": "wheel-engine", "status": "live", "title": "Wheel engine", "text": "Cash, short put, assigned, shares, covered call, called away. Premiums modeled with Black-Scholes from the feed's realized volatility; paper only.", "check": "https://volvaira.xyz/docs#wheel" },
+    { "id": "rim-test", "status": "live", "title": "Rim test", "text": "Replay your wheel rules over real Chainlink rounds and compare with hold and cash. Every decision carries its roundId.", "check": "https://volvaira.xyz/desk" },
+    { "id": "house-spinners", "status": "live", "title": "House spinners and the Spin log", "text": "NVDA conservative, TSLA aggressive and SPY steady tick every hour on live feeds. Each decision is logged with the Chainlink roundId anyone can check.", "check": "https://volvaira.xyz/verify" },
+    { "id": "paper-spinners", "status": "live", "title": "Your own paper spinner from the Spin desk", "text": "No login. Set the rules, run a Rim test, launch it; it ticks hourly like the house spinners.", "check": "https://volvaira.xyz/desk" },
+    { "id": "describe-your-wheel", "status": "live", "title": "Describe your wheel (AI)", "text": "Write your wheel in plain English; the AI fills the rule fields and the server checks and clamps them. You review before you run it.", "check": "https://volvaira.xyz/desk" },
+    { "id": "api-mcp", "status": "live", "title": "Public API, MCP, llms.txt and agent card", "text": "Read-only, no key. MCP with six tools: feeds, rimtest, spinners, spinlog, stake, compose.", "check": "https://volvaira.xyz/docs" },
+    { "id": "hub", "status": "live", "title": "The Hub, every feature with its proof", "text": "One page with each feature, its status and a live proof read from the API.", "check": "https://volvaira.xyz/hub" },
+    { "id": "spin-log-reasons", "status": "pending", "title": "Spin log reasons written by AI", "text": "One or two sentences from the logged numbers only. Pending: no AI-written reason was logged yet when this list was seeded.", "check": "https://volvaira.xyz/verify" },
+    { "id": "vairastake", "status": "pending", "title": "VairaStake: stake $VAIRA, ETH streamed to stakers", "text": "Opens about one hour after launch. Stakers are paid in ETH funded by hand from creator fees (target 10%), each funding streamed over about an hour once at least 1,000,000 VAIRA is staked.", "check": "https://volvaira.xyz/stake" }
+  ]
+}

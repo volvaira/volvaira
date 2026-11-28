@@ -1,0 +1,24 @@
+{
+  "name": "volvaira-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Volvaira Telegram group agent (@volvairabot) for t.me/volvaira",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/src/main.js",
+    "samples": "tsc -p . && node dist/scripts/samples.js",
+    "test": "tsc -p . && VOLVAIRA_API=http://127.0.0.1:9 VOLVAIRA_BOT_DATA=./data-test VOLVAIRA_CA= DRY_RUN= OPENROUTER_API_KEY= node --test dist/test/*.test.js"
+  },
+  "dependencies": {
+    "@grammyjs/auto-retry": "2.0.2",
+    "grammy": "1.46.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "5.9.3"
+  }
+}

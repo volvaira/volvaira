@@ -1,0 +1,7 @@
+{
+  "_note": "Dated notes the agent may repeat as written (no extra dates). Edit when news changes; expired items drop out. Before launch: CA not set. At launch: replace the first item.",
+  "items": [
+    { "from": "2026-11-28T00:00Z", "until": "2026-12-15T00:00Z", "text": "$VAIRA has not launched yet and no launch date is given. The CA is posted at launch, only in the pinned post and on volvaira.xyz; any address seen before that is not ours." },
+    { "from": "2026-11-28T00:00Z", "until": "2026-12-15T00:00Z", "text": "Staking opens about one hour after launch, when the VairaStake contract is deployed. Its address will appear on volvaira.xyz/stake." }
+  ]
+}

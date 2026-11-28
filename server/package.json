@@ -1,0 +1,29 @@
+{
+  "name": "volvaira-server",
+  "version": "0.1.0",
+  "description": "Volvaira: paper wheel-strategy spinners on Robinhood Chain stock-token Chainlink feeds, Rim tests, Spin log, VairaStake stats",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --experimental-strip-types src/main.ts",
+    "start": "node --env-file-if-exists=.env dist/main.mjs",
+    "test": "node --test --test-concurrency=1 --experimental-strip-types test/*.test.ts",
+    "typecheck": "tsc -p .",
+    "mcp": "node --env-file-if-exists=.env --experimental-strip-types mcp/stdio.ts",
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node22 --packages=external --outfile=dist/main.mjs && esbuild mcp/stdio.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/volvaira-mcp.mjs --banner:js=\"import{createRequire as __cr}from'node:module';const require=__cr(import.meta.url);\" && node scripts/sha256.mjs dist/volvaira-mcp.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "hono": "^4.13.22",
+    "viem": "^2.58.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

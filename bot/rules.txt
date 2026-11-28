@@ -1,0 +1,15 @@
+Volvaira · $VAIRA · The Wheel code
+
+Volvaira runs no-code wheel-strategy spinners on Robinhood Chain stock tokens. Paper only: options are synthetic, premiums are modeled with Black-Scholes from Chainlink feeds, and every decision lands in the Spin log with its Chainlink roundId.
+
+1. Talk about Volvaira, the spinners, Rim tests, staking, ideas and bugs. The Volvaira agent (an AI agent run by the team) answers here; the dev reads every idea and complaint.
+2. Ideas and bugs: /nudge <text>. Complaints in this chat are logged for the dev automatically.
+3. Promo, listings, vote or trending offers, "DM me" and invites to other groups are deleted with a warning. A second one within 24 h is a ban.
+4. Scams are an instant ban: asking for keys or seed phrases, "validate your wallet", fake airdrops, "new CA / migration, register here", "private holders group, DM me".
+5. Accounts using the Volvaira name or posing as staff (Dev, Admin, Owner, CEO, Support…) are removed. The only official agent is @volvairabot. Admins never DM first and never ask for keys.
+6. New features are announced here only after they are built, tested and live, with a link to check them yourself.
+7. Everything posted on X (@volvaira) also lands here.
+8. CA: posted at launch, only in this pinned post and on volvaira.xyz. Nothing here is financial advice.
+
+Web: https://volvaira.xyz
+X: https://x.com/volvaira

@@ -1,0 +1,11 @@
+From the hub, the dev here.
+
+Volvaira lets you run a wheel strategy on Robinhood Chain stock tokens without writing code: you set the rules (put strike, call strike, tenor, size, breaker), test them against real Chainlink prices in the Rim test, and let a spinner run them every hour. It is paper only, and every decision is logged with the Chainlink round you can check yourself.
+
+Staking: hold $VAIRA, stake it, and get ETH that we send by hand from creator fees (target 10%), streamed over about an hour. It opens about one hour after launch. No promises on amounts.
+
+How to reach me: ask here, or send /nudge <your idea or bug>. I read every one. The Volvaira agent answers questions around the clock; it is an AI agent and says so.
+
+We never DM first and never ask for keys. The CA comes only from the pinned post and volvaira.xyz.
+
+Watch the house spinners: https://volvaira.xyz

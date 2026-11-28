@@ -1,0 +1,29 @@
+# dependencies and builds
+node_modules/
+.next/
+dist/
+out/
+cache/
+broadcast/
+contracts/lib/
+*.tsbuildinfo
+
+# runtime data
+data/
+data-test/
+bot/SAMPLES.md
+bot/assets/
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.token
+secrets*
+
+# misc
+*.log
+.DS_Store
+.deploy-host
