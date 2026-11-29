@@ -1,0 +1,22 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "total-staked",
+  "description": "Read total $VAIRA (base units, 18 decimals) staked in VairaStake.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "totalStaked",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  "inputs": [],
+  "kind": "read"
+}

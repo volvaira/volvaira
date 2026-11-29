@@ -1,0 +1,17 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "exit",
+  "description": "Exit VairaStake: withdraw the whole stake and claim all earned ETH in one transaction.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "exit",
+    "stateMutability": "nonpayable",
+    "inputs": [],
+    "outputs": []
+  },
+  "inputs": [],
+  "kind": "tx"
+}

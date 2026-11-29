@@ -1,0 +1,22 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "streaming",
+  "description": "Read whether VairaStake is streaming ETH to stakers right now.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "streaming",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  "inputs": [],
+  "kind": "read"
+}

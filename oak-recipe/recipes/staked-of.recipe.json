@@ -1,0 +1,33 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "staked-of",
+  "description": "Read how much $VAIRA (base units, 18 decimals) an address has staked in VairaStake.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "stakedOf",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "name": "user",
+      "type": "address",
+      "description": "Staker address"
+    }
+  ],
+  "kind": "read"
+}

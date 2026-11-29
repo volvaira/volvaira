@@ -1,0 +1,33 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "earned",
+  "description": "Read the ETH (wei) an address has earned and can claim now from VairaStake.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "earned",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "user",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "name": "user",
+      "type": "address",
+      "description": "Staker address"
+    }
+  ],
+  "kind": "read"
+}

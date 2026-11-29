@@ -1,0 +1,32 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "stake",
+  "description": "Stake $VAIRA in VairaStake on Robinhood Chain. Oak first approves exactly this amount (never unlimited). Stakers share only ETH actually funded from creator fees; nothing is promised. Withdraw any time.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "stake",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "amount",
+        "type": "uint256"
+      }
+    ],
+    "outputs": []
+  },
+  "inputs": [
+    {
+      "name": "amount",
+      "type": "uint256",
+      "description": "$VAIRA amount in base units as a decimal string (18 decimals): 1000000000000000000 = 1 VAIRA"
+    }
+  ],
+  "kind": "tx",
+  "approve": {
+    "token": "0x21d11580aAD2d5E1f5456085894621a6f564d86c",
+    "amountFromInput": "amount"
+  }
+}

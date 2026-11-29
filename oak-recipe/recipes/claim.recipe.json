@@ -1,0 +1,17 @@
+{
+  "schema": "oak-recipe/v1",
+  "project": "volvaira",
+  "name": "claim",
+  "description": "Claim the ETH this wallet has earned in VairaStake. The stake stays in place.",
+  "chainId": 4663,
+  "contract": "0x69c880761DCF6d21111E50f47fB9f5DFaeD1Da14",
+  "function": {
+    "type": "function",
+    "name": "claim",
+    "stateMutability": "nonpayable",
+    "inputs": [],
+    "outputs": []
+  },
+  "inputs": [],
+  "kind": "tx"
+}
